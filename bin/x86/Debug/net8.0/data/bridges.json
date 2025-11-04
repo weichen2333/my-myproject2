@@ -1,0 +1,13 @@
+{
+  "nextId": 3,
+  "items": [
+    {
+      "id": 2,
+      "name": "\u6F14\u793A\u5927\u6865",
+      "province": "\u6C5F\u82CF",
+      "city": "\u5357\u901A",
+      "posX": 50,
+      "posY": 50
+    }
+  ]
+}

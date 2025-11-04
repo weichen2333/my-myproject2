@@ -1,0 +1,531 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|c:\\users\\98509\\desktop\\fullstack\\guanhebridgemonitor1101\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|solutionrelative:wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|c:\\users\\98509\\desktop\\fullstack\\guanhebridgemonitor1101\\services\\storage\\filebridgerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|solutionrelative:services\\storage\\filebridgerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|c:\\users\\98509\\desktop\\fullstack\\guanhebridgemonitor1101\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|c:\\users\\98509\\desktop\\fullstack\\guanhebridgemonitor1101\\services\\storage\\filejsonstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|solutionrelative:services\\storage\\filejsonstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|c:\\users\\98509\\desktop\\fullstack\\guanhebridgemonitor1101\\services\\interfaces\\iplcservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|solutionrelative:services\\interfaces\\iplcservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|c:\\users\\98509\\desktop\\fullstack\\guanhebridgemonitor1101\\controllers\\bridgescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|solutionrelative:controllers\\bridgescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|c:\\users\\98509\\desktop\\fullstack\\guanhebridgemonitor1101\\services\\interfaces\\iconfigservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|solutionrelative:services\\interfaces\\iconfigservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|c:\\users\\98509\\desktop\\fullstack\\guanhebridgemonitor1101\\services\\interfaces\\ibridgerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|solutionrelative:services\\interfaces\\ibridgerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|c:\\users\\98509\\desktop\\fullstack\\guanhebridgemonitor1101\\services\\storage\\fileconfigservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|solutionrelative:services\\storage\\fileconfigservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|c:\\users\\98509\\desktop\\fullstack\\guanhebridgemonitor1101\\services\\storage\\bridgesdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|solutionrelative:services\\storage\\bridgesdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|c:\\users\\98509\\desktop\\fullstack\\guanhebridgemonitor1101\\models\\cameracfg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|solutionrelative:models\\cameracfg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|c:\\users\\98509\\desktop\\fullstack\\guanhebridgemonitor1101\\models\\bridgedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|solutionrelative:models\\bridgedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|c:\\users\\98509\\desktop\\fullstack\\guanhebridgemonitor1101\\controllers\\configcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|solutionrelative:controllers\\configcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|c:\\users\\98509\\desktop\\fullstack\\guanhebridgemonitor1101\\services\\hardware\\realplcservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|solutionrelative:services\\hardware\\realplcservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|c:\\users\\98509\\desktop\\fullstack\\guanhebridgemonitor1101\\hubs\\bridgemonitorhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|solutionrelative:hubs\\bridgemonitorhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|c:\\users\\98509\\desktop\\fullstack\\guanhebridgemonitor1101\\controllers\\vehiclecontrolcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|solutionrelative:controllers\\vehiclecontrolcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|c:\\users\\98509\\desktop\\fullstack\\guanhebridgemonitor1101\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|c:\\users\\98509\\desktop\\fullstack\\guanhebridgemonitor1101\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|c:\\users\\98509\\desktop\\fullstack\\guanhebridgemonitor1101\\models\\bridgeinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|solutionrelative:models\\bridgeinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|c:\\users\\98509\\desktop\\fullstack\\guanhebridgemonitor1101\\models\\camerainfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|solutionrelative:models\\camerainfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|c:\\users\\98509\\desktop\\fullstack\\guanhebridgemonitor1101\\models\\vehicleoverview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|solutionrelative:models\\vehicleoverview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|c:\\users\\98509\\desktop\\fullstack\\guanhebridgemonitor1101\\models\\batterystatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|solutionrelative:models\\batterystatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|c:\\users\\98509\\desktop\\fullstack\\guanhebridgemonitor1101\\models\\vehiclestatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|solutionrelative:models\\vehiclestatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|c:\\users\\98509\\desktop\\fullstack\\guanhebridgemonitor1101\\workers\\plcpollingworker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|solutionrelative:workers\\plcpollingworker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|c:\\users\\98509\\desktop\\fullstack\\guanhebridgemonitor1101\\services\\interfaces\\ibmsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|solutionrelative:services\\interfaces\\ibmsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|c:\\users\\98509\\desktop\\fullstack\\guanhebridgemonitor1101\\guanhebridgemonitor.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|solutionrelative:guanhebridgemonitor.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|c:\\users\\98509\\desktop\\fullstack\\guanhebridgemonitor1101\\controllers\\plctestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|solutionrelative:controllers\\plctestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|c:\\users\\98509\\desktop\\fullstack\\guanhebridgemonitor1101\\models\\alarmentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|solutionrelative:models\\alarmentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|c:\\users\\98509\\desktop\\fullstack\\guanhebridgemonitor1101\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|solutionrelative:migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|c:\\users\\98509\\desktop\\fullstack\\guanhebridgemonitor1101\\migrations\\20251026094715_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|solutionrelative:migrations\\20251026094715_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|c:\\users\\98509\\desktop\\fullstack\\guanhebridgemonitor1101\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33D459F8-9ADD-4349-AC0C-8E5E927A9E74}|GuanHeBridgeMonitor.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FileConfigService.cs",
+              "DocumentMoniker": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Services\\Storage\\FileConfigService.cs",
+              "RelativeDocumentMoniker": "Services\\Storage\\FileConfigService.cs",
+              "ToolTip": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Services\\Storage\\FileConfigService.cs",
+              "RelativeToolTip": "Services\\Storage\\FileConfigService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T15:55:34.53Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FileBridgeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Services\\Storage\\FileBridgeRepository.cs",
+              "RelativeDocumentMoniker": "Services\\Storage\\FileBridgeRepository.cs",
+              "ToolTip": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Services\\Storage\\FileBridgeRepository.cs",
+              "RelativeToolTip": "Services\\Storage\\FileBridgeRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T15:55:14.58Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IConfigService.cs",
+              "DocumentMoniker": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Services\\Interfaces\\IConfigService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IConfigService.cs",
+              "ToolTip": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Services\\Interfaces\\IConfigService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IConfigService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T15:54:38.252Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IBridgeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Services\\Interfaces\\IBridgeRepository.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IBridgeRepository.cs",
+              "ToolTip": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Services\\Interfaces\\IBridgeRepository.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IBridgeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T15:53:41.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FileJsonStore.cs",
+              "DocumentMoniker": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Services\\Storage\\FileJsonStore.cs",
+              "RelativeDocumentMoniker": "Services\\Storage\\FileJsonStore.cs",
+              "ToolTip": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Services\\Storage\\FileJsonStore.cs",
+              "RelativeToolTip": "Services\\Storage\\FileJsonStore.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAgwAkAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T15:53:14.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BridgeDto.cs",
+              "DocumentMoniker": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Models\\BridgeDto.cs",
+              "RelativeDocumentMoniker": "Models\\BridgeDto.cs",
+              "ToolTip": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Models\\BridgeDto.cs",
+              "RelativeToolTip": "Models\\BridgeDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T15:52:21.979Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BridgesController.cs",
+              "DocumentMoniker": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Controllers\\BridgesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\BridgesController.cs",
+              "ToolTip": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Controllers\\BridgesController.cs",
+              "RelativeToolTip": "Controllers\\BridgesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAowCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T05:31:43.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAMwDYAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T09:43:18.924Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CameraInfo.cs",
+              "DocumentMoniker": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Models\\CameraInfo.cs",
+              "RelativeDocumentMoniker": "Models\\CameraInfo.cs",
+              "ToolTip": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Models\\CameraInfo.cs",
+              "RelativeToolTip": "Models\\CameraInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T09:33:23.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "BridgeInfo.cs",
+              "DocumentMoniker": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Models\\BridgeInfo.cs",
+              "RelativeDocumentMoniker": "Models\\BridgeInfo.cs",
+              "ToolTip": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Models\\BridgeInfo.cs",
+              "RelativeToolTip": "Models\\BridgeInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T04:49:32.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CameraCfg.cs",
+              "DocumentMoniker": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Models\\CameraCfg.cs",
+              "RelativeDocumentMoniker": "Models\\CameraCfg.cs",
+              "ToolTip": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Models\\CameraCfg.cs",
+              "RelativeToolTip": "Models\\CameraCfg.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T16:25:55.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IPlcService.cs",
+              "DocumentMoniker": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Services\\Interfaces\\IPlcService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IPlcService.cs",
+              "ToolTip": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Services\\Interfaces\\IPlcService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IPlcService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T09:35:02.026Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "index.html",
+              "DocumentMoniker": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\wwwroot\\index.html",
+              "RelativeDocumentMoniker": "wwwroot\\index.html",
+              "ToolTip": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\wwwroot\\index.html",
+              "RelativeToolTip": "wwwroot\\index.html",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAAA0EAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-10-29T08:10:43.722Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BridgesData.cs",
+              "DocumentMoniker": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Services\\Storage\\BridgesData.cs",
+              "RelativeDocumentMoniker": "Services\\Storage\\BridgesData.cs",
+              "ToolTip": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Services\\Storage\\BridgesData.cs",
+              "RelativeToolTip": "Services\\Storage\\BridgesData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T16:00:16.561Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ConfigController.cs",
+              "DocumentMoniker": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Controllers\\ConfigController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ConfigController.cs",
+              "ToolTip": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Controllers\\ConfigController.cs",
+              "RelativeToolTip": "Controllers\\ConfigController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T16:24:44.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "VehicleOverview.cs",
+              "DocumentMoniker": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Models\\VehicleOverview.cs",
+              "RelativeDocumentMoniker": "Models\\VehicleOverview.cs",
+              "ToolTip": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Models\\VehicleOverview.cs",
+              "RelativeToolTip": "Models\\VehicleOverview.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T09:33:33.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "VehicleControlController.cs",
+              "DocumentMoniker": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Controllers\\VehicleControlController.cs",
+              "RelativeDocumentMoniker": "Controllers\\VehicleControlController.cs",
+              "ToolTip": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Controllers\\VehicleControlController.cs",
+              "RelativeToolTip": "Controllers\\VehicleControlController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAgwDoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T09:37:15.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-26T09:40:19.091Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-29T08:11:15.901Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "PlcPollingWorker.cs",
+              "DocumentMoniker": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Workers\\PlcPollingWorker.cs",
+              "RelativeDocumentMoniker": "Workers\\PlcPollingWorker.cs",
+              "ToolTip": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Workers\\PlcPollingWorker.cs",
+              "RelativeToolTip": "Workers\\PlcPollingWorker.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAiwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T09:36:40.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BridgeMonitorHub.cs",
+              "DocumentMoniker": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Hubs\\BridgeMonitorHub.cs",
+              "RelativeDocumentMoniker": "Hubs\\BridgeMonitorHub.cs",
+              "ToolTip": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Hubs\\BridgeMonitorHub.cs",
+              "RelativeToolTip": "Hubs\\BridgeMonitorHub.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAowDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T09:36:21.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RealPlcService.cs",
+              "DocumentMoniker": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Services\\Hardware\\RealPlcService.cs",
+              "RelativeDocumentMoniker": "Services\\Hardware\\RealPlcService.cs",
+              "ToolTip": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Services\\Hardware\\RealPlcService.cs",
+              "RelativeToolTip": "Services\\Hardware\\RealPlcService.cs",
+              "ViewState": "AgIAAOkAAAAAAAAAAAAAwJEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T09:58:59.423Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "VehicleStatus.cs",
+              "DocumentMoniker": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Models\\VehicleStatus.cs",
+              "RelativeDocumentMoniker": "Models\\VehicleStatus.cs",
+              "ToolTip": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Models\\VehicleStatus.cs",
+              "RelativeToolTip": "Models\\VehicleStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T09:33:45.72Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "BatteryStatus.cs",
+              "DocumentMoniker": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Models\\BatteryStatus.cs",
+              "RelativeDocumentMoniker": "Models\\BatteryStatus.cs",
+              "ToolTip": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Models\\BatteryStatus.cs",
+              "RelativeToolTip": "Models\\BatteryStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T09:33:06.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IBmsService.cs",
+              "DocumentMoniker": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Services\\Interfaces\\IBmsService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IBmsService.cs",
+              "ToolTip": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Services\\Interfaces\\IBmsService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IBmsService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T09:41:49.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "GuanHeBridgeMonitor.csproj",
+              "DocumentMoniker": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\GuanHeBridgeMonitor.csproj",
+              "RelativeDocumentMoniker": "GuanHeBridgeMonitor.csproj",
+              "ToolTip": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\GuanHeBridgeMonitor.csproj",
+              "RelativeToolTip": "GuanHeBridgeMonitor.csproj",
+              "ViewState": "AgIAAAUAAAAAAAAAAADwvycAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-26T09:30:20.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "PlcTestController.cs",
+              "DocumentMoniker": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Controllers\\PlcTestController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PlcTestController.cs",
+              "ToolTip": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Controllers\\PlcTestController.cs",
+              "RelativeToolTip": "Controllers\\PlcTestController.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAMwFAAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T14:53:10.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ApplicationDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeToolTip": "Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T13:33:44.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "AlarmEntry.cs",
+              "DocumentMoniker": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Models\\AlarmEntry.cs",
+              "RelativeDocumentMoniker": "Models\\AlarmEntry.cs",
+              "ToolTip": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Models\\AlarmEntry.cs",
+              "RelativeToolTip": "Models\\AlarmEntry.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T09:32:48.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T09:41:27.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "20251026094715_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Migrations\\20251026094715_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251026094715_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\98509\\Desktop\\fullstack\\GuanHeBridgeMonitor1101\\Migrations\\20251026094715_InitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20251026094715_InitialCreate.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T09:47:15.954Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

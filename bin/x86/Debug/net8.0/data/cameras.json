@@ -1,0 +1,28 @@
+{
+  "cameras": [
+    {
+      "id": 1,
+      "name": "\u6444\u50CF\u59341",
+      "sourceType": "hls",
+      "url": "/streams/veh1_cam1.m3u8"
+    },
+    {
+      "id": 2,
+      "name": "\u6444\u50CF\u59342",
+      "sourceType": "hls",
+      "url": "/streams/veh1_cam1.m3u8"
+    },
+    {
+      "id": 3,
+      "name": "\u6444\u50CF\u59343",
+      "sourceType": "hls",
+      "url": "/streams/veh1_cam1.m3u8"
+    },
+    {
+      "id": 4,
+      "name": "\u6444\u50CF\u59344",
+      "sourceType": "hls",
+      "url": "/streams/veh1_cam1.m3u8"
+    }
+  ]
+}

@@ -1,0 +1,1037 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>桥梁监控平台</title>
+
+    <style>
+        :root {
+            --bg: #0e0f12;
+            --panel: #16181e;
+            --panel2: #1b1e25;
+            --line: #2a2f3a;
+            --text: #e9ecf1;
+            --muted: #9aa3b2;
+            --accent: #4ea8ff;
+            --ok: #19c37d;
+            --err: #ef4444;
+            --warn: #f59e0b;
+            --radius: 14px;
+            --pad: 14px;
+            --gap: 14px;
+            --shadow: 0 8px 24px rgba(0,0,0,.35);
+            --grad: linear-gradient(180deg,#171a21 0%,#12141a 100%);
+            --grad2: linear-gradient(180deg,#1e222b 0%,#171a21 100%);
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        html, body {
+            height: 100%
+        }
+
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--text);
+            font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans SC",sans-serif
+        }
+
+        .nav {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            height: 56px;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 0 16px;
+            background: linear-gradient(180deg,#12141a 0%,#0f1115 100%);
+            border-bottom: 1px solid var(--line);
+            backdrop-filter: saturate(1.2) blur(6px)
+        }
+
+            .nav a {
+                color: var(--text);
+                text-decoration: none;
+                padding: 8px 10px;
+                border-radius: 10px
+            }
+
+                .nav a:hover {
+                    background: rgba(255,255,255,.06)
+                }
+
+        .brand {
+            font-weight: 800;
+            letter-spacing: .5px
+        }
+
+        .spacer {
+            flex: 1
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            border: 1px solid var(--line);
+            padding: 4px 8px;
+            border-radius: 999px;
+            font-size: 12px;
+            color: var(--muted);
+            background: #12141a
+        }
+
+        .dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%
+        }
+
+            .dot.ok {
+                background: var(--ok)
+            }
+
+            .dot.err {
+                background: var(--err)
+            }
+
+        .page {
+            height: calc(100vh - 56px);
+            padding: var(--gap)
+        }
+
+        .layout {
+            height: 100%;
+            display: grid;
+            gap: var(--gap);
+            grid-template-columns: 360px 1fr
+        }
+
+        @media (max-width:1200px) {
+            .layout {
+                grid-template-columns: 1fr
+            }
+        }
+
+        .card {
+            background: var(--grad);
+            border: 1px solid var(--line);
+            border-radius: var(--radius);
+            padding: var(--pad);
+            box-shadow: var(--shadow);
+            transition: transform .15s ease,box-shadow .2s ease,border-color .2s ease
+        }
+
+            .card:hover {
+                transform: translateY(-1px);
+                box-shadow: 0 12px 28px rgba(0,0,0,.38)
+            }
+
+            .card h2 {
+                margin: 0 0 10px 0;
+                font-size: clamp(16px,1.6vw,18px);
+                color: var(--accent);
+                letter-spacing: .2px
+            }
+
+        .row {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap
+        }
+
+        .btn {
+            padding: 10px 14px;
+            border: 1px solid transparent;
+            border-radius: 12px;
+            background: var(--accent);
+            color: #fff;
+            font-weight: 700;
+            cursor: pointer;
+            transition: .15s transform ease,.2s box-shadow ease
+        }
+
+            .btn:hover {
+                transform: translateY(-1px);
+                box-shadow: 0 10px 24px rgba(78,168,255,.22)
+            }
+
+            .btn:active {
+                transform: translateY(0)
+            }
+
+            .btn.ghost {
+                background: rgba(255,255,255,.06);
+                color: var(--text);
+                border-color: var(--line)
+            }
+
+            .btn.red {
+                background: var(--err)
+            }
+
+            .btn[disabled] {
+                opacity: .6;
+                cursor: not-allowed
+            }
+
+        .muted {
+            color: var(--muted)
+        }
+
+        .left {
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: var(--gap);
+            overflow: auto;
+            padding-right: 4px
+        }
+
+        .list {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            background: var(--panel2);
+            overflow: hidden
+        }
+
+            .list li {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                padding: 10px 12px;
+                border-bottom: 1px solid var(--line)
+            }
+
+                .list li:last-child {
+                    border-bottom: none
+                }
+
+        .item-name {
+            font-weight: 700
+        }
+
+        .item-sub {
+            font-size: 12px;
+            color: var(--muted)
+        }
+
+        .icon-btn {
+            background: transparent;
+            border: 1px solid var(--line);
+            color: var(--text);
+            border-radius: 10px;
+            padding: 6px 10px;
+            cursor: pointer
+        }
+
+            .icon-btn:hover {
+                background: rgba(255,255,255,.06)
+            }
+
+        .map-wrap {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            min-height: 460px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px
+        }
+
+        .map-stage {
+            position: relative;
+            flex: 1;
+            min-height: 0;
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            overflow: hidden;
+            background: #0a0a0a
+        }
+
+            .map-stage img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                display: block
+            }
+
+        .pin-layer {
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none
+        }
+
+        .pin {
+            position: absolute;
+            transform: translate(-50%,-100%);
+            pointer-events: auto
+        }
+
+            .pin .dot {
+                width: 14px;
+                height: 14px;
+                border: 2px solid #fff;
+                border-radius: 50%;
+                background: #e53935;
+                box-shadow: 0 0 0 3px rgba(229,57,53,.3)
+            }
+
+            .pin .label {
+                position: absolute;
+                top: -26px;
+                left: 50%;
+                transform: translateX(-50%);
+                background: rgba(0,0,0,.55);
+                padding: 4px 8px;
+                border-radius: 999px;
+                font-size: 12px;
+                white-space: nowrap
+            }
+
+            .pin.active .dot {
+                background: var(--ok);
+                box-shadow: 0 0 0 4px rgba(25,195,125,.28)
+            }
+
+        .tabs {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap
+        }
+
+        .tab {
+            padding: 8px 12px;
+            border: 1px solid var(--line);
+            border-radius: 999px;
+            background: var(--panel2);
+            color: var(--text);
+            cursor: pointer;
+            font-weight: 600
+        }
+
+            .tab.active {
+                background: var(--accent);
+                border-color: transparent
+            }
+
+        .video-wrap {
+            position: relative;
+            flex: 1;
+            min-height: 0;
+            background: #000;
+            border-radius: 14px;
+            overflow: hidden;
+            border: 1px solid var(--line)
+        }
+
+        .video-stage {
+            width: 100%;
+            height: 100%;
+            aspect-ratio: 16/9;
+            max-height: 100%;
+            margin: auto;
+            display: flex
+        }
+
+            .video-stage video {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                display: block;
+                background: #000
+            }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(2,minmax(0,1fr));
+            gap: 10px
+        }
+
+        @media (max-width:700px) {
+            .stats-grid {
+                grid-template-columns: 1fr
+            }
+        }
+
+        .stat {
+            background: var(--grad2);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            padding: 10px 12px;
+            display: flex;
+            flex-direction: column;
+            gap: 2px
+        }
+
+            .stat .k {
+                font-size: 12px;
+                color: var(--muted);
+                letter-spacing: .2px
+            }
+
+            .stat .v {
+                font-weight: 800;
+                font-size: 18px;
+                letter-spacing: .2px
+            }
+
+        .grid-auto {
+            display: grid;
+            gap: 14px;
+            grid-template-columns: repeat(auto-fit,minmax(360px,1fr))
+        }
+
+        .feedback {
+            position: fixed;
+            top: 12px;
+            right: 12px;
+            z-index: 1000;
+            display: none;
+            padding: 12px 18px;
+            border-radius: 10px;
+            color: #fff;
+            box-shadow: var(--shadow)
+        }
+
+            .feedback.show {
+                display: block
+            }
+
+            .feedback.ok {
+                background: var(--ok)
+            }
+
+            .feedback.err {
+                background: var(--err)
+            }
+    </style>
+
+    <script src="https://unpkg.com/vue@3/dist/vue.global.prod.js"></script>
+    <script src="https://unpkg.com/vue-router@4"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/microsoft-signalr/8.0.0/signalr.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+</head>
+<body>
+    <div id="app">
+        <!-- 顶栏 -->
+        <div class="nav">
+            <div class="brand">桥梁监控平台</div>
+            <a href="#" @click.prevent="$router.push('/bridges')">主界面</a>
+            <template v-if="currentBridge">
+                <a href="#" @click.prevent="$router.push(`/bridge/${currentBridge.id}/control`)">控制</a>
+                <a href="#" @click.prevent="$router.push(`/bridge/${currentBridge.id}/monitor`)">监看</a>
+                <a href="#" @click.prevent="$router.push(`/bridge/${currentBridge.id}/settings`)">系统设置</a>
+                <a href="#" @click.prevent="$router.push(`/bridge/${currentBridge.id}/logs`)">日志</a>
+            </template>
+            <div class="spacer"></div>
+
+            <!-- 双状态徽章 -->
+            <div class="badge" title="与服务器的 SignalR 连接">
+                <span class="dot" :class="state.connected?'ok':'err'"></span> 服务器 {{ state.connected?'已连接':'未连接' }}
+            </div>
+            <div class="badge" :title="plcTitle">
+                <span class="dot" :class="state.plcConnected?'ok':'err'"></span> PLC {{ state.plcConnected?'已连接':'未连接' }}
+            </div>
+
+            <div class="muted" style="margin-left:10px">当前：{{ currentBridge ? currentBridge.name : '未选择' }}</div>
+        </div>
+
+        <div class="page">
+            <router-view :state="state" :hub="hub" :bridges="bridges" @select-bridge="selectBridge" />
+        </div>
+
+        <div class="feedback" :class="['feedback', feedback.show?'show':'', feedback.ok?'ok':'err']">
+            {{ feedback.message }}
+        </div>
+    </div>
+
+    <script>
+const { createApp, reactive, ref, computed, onMounted, watch } = Vue;
+const { createRouter, createWebHistory, useRoute } = VueRouter;
+
+/* 全局状态 */
+const state = reactive({
+  connected: false,        // SignalR 连接
+  plcConnected: false,     // ✅ PLC 真实连通
+  plcMessage: '',          // ✅ 最近一次 ping 的消息
+  vehicleStatus:{ speed:null, voltage:null, current:null, noise:null, runTimeHours:null, batteryPercent:null },
+  batteryStatus:{ batteryPercent:null, workTimeHours:null, voltage:null, current:null, temperature:null },
+  cameras:[
+    { id:1, name:'前视', sourceType:'hls', url:'/streams/veh1_cam1.m3u8' },
+    { id:2, name:'后视', sourceType:'hls', url:'/streams/veh1_cam2.m3u8' },
+    { id:3, name:'左侧', sourceType:'hls', url:'/streams/veh1_cam3.m3u8' },
+    { id:4, name:'右侧', sourceType:'hls', url:'/streams/veh1_cam4.m3u8' },
+  ],
+});
+const feedback = reactive({ show:false, ok:true, message:'' });
+function showFeedback(msg, ok=true){ feedback.message=msg; feedback.ok=ok; feedback.show=true; clearTimeout(showFeedback._t); showFeedback._t=setTimeout(()=>feedback.show=false,2500); }
+
+/* 计算属性：PLC 徽章提示 */
+const plcTitle = computed(()=> state.plcConnected ? 'PLC 链路正常' : (state.plcMessage || 'PLC 未连接') );
+
+/* SignalR */
+const hub = new signalR.HubConnectionBuilder().withUrl('/bridgeMonitorHub').withAutomaticReconnect().build();
+
+/* 桥梁列表 */
+const bridges = reactive({ list:[] });
+async function loadBridges(){
+  try{
+    const r = await fetch('/api/bridges', { headers:{ 'Accept':'application/json' }});
+    if(r.ok){ bridges.list = await r.json(); return; }
+    const txt = await r.text(); bridges.list=[]; showFeedback('桥梁列表获取失败（'+r.status+'）：' + (txt?.slice(0,120)||''), false);
+  }catch(e){ bridges.list=[]; showFeedback('桥梁列表获取失败（网络异常）：'+e.message, false); }
+}
+
+/* 当前桥 */
+const routerCurrentBridgeId = ref(null);
+const currentBridge = computed(()=> bridges.list.find(b=> String(b.id)===String(routerCurrentBridgeId.value)) || null);
+
+/* 定时 Ping PLC */
+let plcTimer = null;
+async function pingPlc(){
+  try{
+    const r = await fetch('/api/VehicleControl/ping', { cache:'no-store' });
+    if(!r.ok){
+      state.plcConnected = false;
+      const t = await r.text().catch(()=> '');
+      state.plcMessage = t?.slice(0,120) || ('HTTP '+r.status);
+      return;
+    }
+    const j = await r.json();
+    state.plcConnected = !!(j.ok ?? j.success ?? true);
+    state.plcMessage = j.message || '';
+  }catch(e){
+    state.plcConnected = false;
+    state.plcMessage = e.message || '网络异常';
+  }
+}
+
+/* 视频播放器 */
+const VideoPlayer = {
+  name:'VideoPlayer',
+  props:{ title:String, sourceType:String, url:String },
+  template:`<div class="video-wrap"><div class="video-stage"><video ref="v" playsinline autoplay muted controls></video></div></div>`,
+  setup(props){
+    const v = ref(null), hls = ref(null);
+    function cleanup(){
+      try{ if(hls.value){hls.value.destroy(); hls.value=null;} }catch{}
+      const el=v.value; if(!el) return;
+      try{
+        if(el.srcObject){ el.srcObject.getTracks?.().forEach(t=>t.stop()); el.srcObject=null; }
+        el.removeAttribute('src'); el.load(); el.pause();
+      }catch{}
+    }
+    async function play(){
+      cleanup(); const el=v.value; if(!el) return;
+      if(props.sourceType==='hls'){
+        if(Hls.isSupported()){
+          const instance = new Hls({ debug:false, lowLatencyMode:true, backBufferLength:30 });
+          instance.on(Hls.Events.ERROR,(e,d)=>{
+            const msg = `HLS错误: ${d?.type || d?.details || 'unknown'} ${d?.response?.code||''}`;
+            if(d?.fatal || /MANIFEST|FRAG/.test(d?.details||'')) showFeedback(msg,false);
+          });
+          instance.attachMedia(el);
+          instance.on(Hls.Events.MEDIA_ATTACHED,()=>instance.loadSource(props.url));
+          instance.on(Hls.Events.MANIFEST_PARSED,()=>el.play().catch(()=>{}));
+          hls.value = instance;
+        }else{
+          el.src = props.url; el.play().catch(()=>{});
+        }
+      }else if(props.sourceType==='file'){ el.src = props.url; el.play().catch(()=>{}); }
+      else if(props.sourceType==='usb'){
+        try{ const s=await navigator.mediaDevices.getUserMedia({video:true,audio:false}); el.srcObject=s; await el.play(); }
+        catch(e){ showFeedback('本地摄像头失败：'+e.message,false); }
+      }else{ showFeedback('未支持的来源：'+props.sourceType,false); }
+    }
+    onMounted(play);
+    watch(()=>[props.sourceType, props.url], ()=>play(), {flush:'post'});
+    return { v };
+  }
+};
+
+/* 主界面（保持原有） */
+const BridgesHome = {
+  props:['bridges'],
+  emits:['select-bridge'],
+  template:`
+    <div class="layout">
+      <aside class="left">
+        <div class="card">
+          <h2>桥梁目录</h2>
+          <div class="row">
+            <input v-model="kw" placeholder="搜索桥梁"
+                   style="flex:1;padding:9px 10px;border-radius:10px;border:1px solid var(--line);background:#14171c;color:var(--text)" />
+            <button class="btn" @click="openCreate">新增</button>
+          </div>
+        </div>
+        <ul class="list">
+          <li v-if="filtered.length===0" class="muted" style="padding:12px">（暂无桥梁，点击“新增”创建）</li>
+          <li v-for="b in filtered" :key="b.id">
+            <div>
+              <div class="item-name">{{ b.name }}</div>
+              <div class="item-sub">{{ b.province||'-' }} {{ b.city||'' }}</div>
+            </div>
+            <div class="row">
+              <button class="icon-btn" @click="center(b)">定位</button>
+              <button class="icon-btn" @click="edit(b)">编辑</button>
+              <button class="icon-btn" @click="enter(b)">进入</button>
+              <button class="icon-btn" @click="remove(b)">删除</button>
+            </div>
+          </li>
+        </ul>
+      </aside>
+
+      <main class="map-wrap">
+        <div class="card" style="display:flex;justify-content:space-between;align-items:center">
+          <h2>中国地图 · 桥梁标注</h2>
+          <div class="muted">提示：点击“定位/编辑”可拖拽标注；点击“进入”跳转该桥的控制/监看等页面</div>
+        </div>
+        <div class="map-stage" ref="mapEl" @click="mapClick">
+          <img src="/img/china-map.png" alt="China Map"
+               onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?><svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 1200 680&quot;><rect width=&quot;1200&quot; height=&quot;680&quot; fill=&quot;#0a0a0a&quot;/><text x=&quot;50%&quot; y=&quot;50%&quot; fill=&quot;#666&quot; font-size=&quot;32&quot; dominant-baseline=&quot;middle&quot; text-anchor=&quot;middle&quot;>地图占位图（/img/china-map.png 未找到）</text></svg>';" />
+          <div class="pin-layer">
+            <div v-for="b in bridges.list" :key="b.id"
+                 class="pin" :class="{active:activeId===b.id}"
+                 :style="pinStyle(b)" @mousedown.stop="startDrag(b,$event)"
+                 @click.stop="focus(b)">
+              <div class="label">{{ b.name }}</div>
+              <div class="dot"></div>
+            </div>
+          </div>
+        </div>
+
+        <div v-if="active" class="card">
+          <div class="row" style="justify-content:space-between;align-items:center">
+            <div>
+              <div style="font-weight:800">{{ active.name }}</div>
+              <div class="muted">{{ active.province||'-' }} {{ active.city||'' }} · ({{ active.posX.toFixed(1) }}%, {{ active.posY.toFixed(1) }}%)</div>
+            </div>
+            <div class="row">
+              <button class="btn" @click="enter(active)">进入控制界面</button>
+              <button class="btn ghost" @click="edit(active)">编辑</button>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <!-- 弹窗：新增/编辑 -->
+    <div v-if="dialog.show" class="card" style="position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:1000;min-width:360px">
+      <h2>{{ dialog.mode==='create'?'新增桥梁':'编辑桥梁' }}</h2>
+      <div class="row">
+        <input v-model="dialog.model.name" placeholder="桥梁名称"
+               style="flex:1;padding:10px;border-radius:10px;border:1px solid var(--line);background:#15171c;color:var(--text)" />
+      </div>
+      <div class="row">
+        <input v-model="dialog.model.province" placeholder="省份"
+               style="flex:1;padding:10px;border-radius:10px;border:1px solid var(--line);background:#15171c;color:var(--text)" />
+        <input v-model="dialog.model.city" placeholder="城市"
+               style="flex:1;padding:10px;border-radius:10px;border:1px solid var(--line);background:#15171c;color:var(--text)" />
+      </div>
+      <div class="row">
+        <input v-model.number="dialog.model.posX" type="number" min="0" max="100" step="0.1" placeholder="X%"
+               style="width:120px;padding:10px;border-radius:10px;border:1px solid var(--line);background:#15171c;color:var(--text)" />
+        <input v-model.number="dialog.model.posY" type="number" min="0" max="100" step="0.1" placeholder="Y%"
+               style="width:120px;padding:10px;border-radius:10px;border:1px solid var(--line);background:#15171c;color:var(--text)" />
+      </div>
+      <div class="row" style="justify-content:flex-end">
+        <button class="btn ghost" @click="dialog.show=false">取消</button>
+        <button class="btn" @click="saveDialog">保存</button>
+      </div>
+    </div>
+  `,
+  setup(props,{emit}){
+    const mapEl = ref(null);
+    const activeId = ref(null);
+    const kw = ref('');
+    const dialog = reactive({ show:false, mode:'create', model:{ id:0, name:'', province:'', city:'', posX:50, posY:50 } });
+
+    const filtered = computed(()=>{
+      const k = kw.value.trim();
+      return k? props.bridges.list.filter(b=>(b.name||'').includes(k)||(b.city||'').includes(k)||(b.province||'').includes(k))
+              : props.bridges.list;
+    });
+    const active = computed(()=> props.bridges.list.find(x=>x.id===activeId.value) || null);
+
+    function pinStyle(b){ return { left:b.posX+'%', top:b.posY+'%' }; }
+    function focus(b){ activeId.value=b.id; }
+    function center(b){ activeId.value=b.id; }
+    function openCreate(){ dialog.show=true; dialog.mode='create'; dialog.model={ id:0, name:'', province:'', city:'', posX:50, posY:50 }; }
+    function edit(b){ dialog.show=true; dialog.mode='edit'; dialog.model=JSON.parse(JSON.stringify(b)); }
+
+    async function remove(b){
+      if(!confirm(`确定删除「${b.name}」?`)) return;
+      try{
+        const r=await fetch(`/api/bridges/${b.id}`,{method:'DELETE'});
+        if(r.status===204||r.ok){ props.bridges.list=props.bridges.list.filter(x=>x.id!==b.id); showFeedback('已删除',true); if(activeId.value===b.id) activeId.value=null; }
+        else{ const txt=await r.text(); showFeedback('删除失败：'+(txt?.slice(0,120)||r.status),false); }
+      }catch(e){ showFeedback('删除失败（网络异常）：'+e.message,false); }
+    }
+    async function saveDialog(){
+      const m=dialog.model;
+      if(!m.name?.trim()){ showFeedback('名称不能为空',false); return; }
+      const payload={ name:m.name, province:m.province||null, city:m.city||null, posX:Number(m.posX)||0, posY:Number(m.posY)||0 };
+      try{
+        if(dialog.mode==='create'){
+          const r=await fetch('/api/bridges',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(payload)});
+          if(r.ok){ const j=await r.json(); props.bridges.list.push(j); showFeedback('已新增',true); dialog.show=false; }
+          else{ const txt=await r.text(); showFeedback('新增失败：'+(txt?.slice(0,160)||r.status),false); }
+        }else{
+          const r=await fetch(`/api/bridges/${m.id}`,{method:'PUT',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(payload)});
+          if(r.ok){ const j=await r.json(); const idx=props.bridges.list.findIndex(x=>x.id===j.id); if(idx>=0) props.bridges.list[idx]=j; showFeedback('已保存',true); dialog.show=false; }
+          else{ const txt=await r.text(); showFeedback('保存失败：'+(txt?.slice(0,160)||r.status),false); }
+        }
+      }catch(e){ showFeedback((dialog.mode==='create'?'新增':'保存')+'失败（网络异常）：'+e.message,false); }
+    }
+    function enter(b){ emit('select-bridge', b.id); }
+
+    function mapClick(e){
+      if(!dialog.show) return;
+      const rect = mapEl.value.getBoundingClientRect();
+      const x = ((e.clientX - rect.left) / rect.width) * 100;
+      const y = ((e.clientY - rect.top) / rect.height) * 100;
+      dialog.model.posX = Math.min(100, Math.max(0, x));
+      dialog.model.posY = Math.min(100, Math.max(0, y));
+    }
+
+    let dragging=null;
+    function startDrag(b,ev){ dragging={id:b.id}; window.addEventListener('mousemove',onDrag); window.addEventListener('mouseup',endDrag); }
+    function onDrag(ev){
+      if(!dragging) return;
+      const b=props.bridges.list.find(x=>x.id===dragging.id); if(!b) return;
+      const rect=mapEl.value.getBoundingClientRect();
+      const x=((ev.clientX-rect.left)/rect.width)*100;
+      const y=((ev.clientY-rect.top)/rect.height)*100;
+      b.posX=Math.min(100,Math.max(0,x));
+      b.posY=Math.min(100,Math.max(0,y));
+    }
+    async function endDrag(){
+      if(!dragging) return;
+      const b=props.bridges.list.find(x=>x.id===dragging.id);
+      dragging=null; window.removeEventListener('mousemove',onDrag); window.removeEventListener('mouseup',endDrag);
+      if(b){
+        try{
+          const r=await fetch(`/api/bridges/${b.id}`,{method:'PUT',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({name:b.name,province:b.province||null,city:b.city||null,posX:b.posX,posY:b.posY})});
+          if(!r.ok){ const txt=await r.text(); showFeedback('更新标注失败：'+(txt?.slice(0,160)||r.status),false); }
+          else showFeedback('已更新标注位置',true);
+        }catch(e){ showFeedback('更新标注失败（网络异常）：'+e.message,false); }
+      }
+    }
+
+    return { mapEl, kw, filtered, activeId, active, pinStyle, focus, center, openCreate, edit, remove, saveDialog, mapClick, startDrag, enter, dialog };
+  }
+};
+
+/* 控制界面：按钮随 PLC 状态禁用 */
+const ControlView = {
+  components:{ VideoPlayer },
+  props:['state','hub'],
+  template:`
+  <div class="layout">
+    <aside class="left">
+      <div class="card">
+        <h2>远程控制</h2>
+        <div class="row" style="gap:8px">
+          <button class="btn" :disabled="disable || pending.Start"   @click="sendCmd('Start')">{{ pending.Start?'启动中…':'启动' }}</button>
+          <button class="btn red" :disabled="disable || pending.Stop" @click="sendCmd('Stop')">{{ pending.Stop?'停止中…':'停止' }}</button>
+        </div>
+        <div class="row" style="gap:8px;margin-top:6px">
+          <button class="btn" :disabled="disable || pending.Forward"  @click="sendCmd('Forward')">{{ pending.Forward?'前进中…':'前进' }}</button>
+          <button class="btn" :disabled="disable || pending.Reverse"  @click="sendCmd('Reverse')">{{ pending.Reverse?'后退中…':'后退' }}</button>
+        </div>
+        <div class="row" style="gap:8px;margin-top:6px">
+          <button class="btn ghost" :disabled="disable || pending.Refresh" @click="refreshNow">{{ pending.Refresh?'刷新中…':'刷新状态' }}</button>
+          <button class="btn ghost" :disabled="pending.Ping"    @click="testPlc">{{ pending.Ping?'测试中…':'测试PLC连接' }}</button>
+        </div>
+        <div class="muted" style="margin-top:6px" v-if="disable">（PLC 未连接，控制与刷新已禁用）</div>
+      </div>
+
+      <div class="card">
+        <h2>检查车运行状态</h2>
+        <div class="stats-grid">
+          <div class="stat"><div class="k">速度 (m/s)</div><div class="v">{{ fmt(state.vehicleStatus.speed) }}</div></div>
+          <div class="stat"><div class="k">电压 (V)</div><div class="v">{{ fmt(state.vehicleStatus.voltage) }}</div></div>
+          <div class="stat"><div class="k">电流 (A)</div><div class="v">{{ fmt(state.vehicleStatus.current) }}</div></div>
+          <div class="stat"><div class="k">噪声 (dB)</div><div class="v">{{ fmt(state.vehicleStatus.noise) }}</div></div>
+          <div class="stat"><div class="k">运行时间 (h)</div><div class="v">{{ fmt(state.vehicleStatus.runTimeHours) }}</div></div>
+          <div class="stat"><div class="k">电量 (%)</div><div class="v">{{ fmt(state.vehicleStatus.batteryPercent) }}</div></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>蓄电池状态</h2>
+        <div class="stats-grid">
+          <div class="stat"><div class="k">电量 (%)</div><div class="v">{{ fmt(state.batteryStatus.batteryPercent) }}</div></div>
+          <div class="stat"><div class="k">剩余时间 (h)</div><div class="v">{{ fmt(state.batteryStatus.workTimeHours) }}</div></div>
+          <div class="stat"><div class="k">电压 (V)</div><div class="v">{{ fmt(state.batteryStatus.voltage) }}</div></div>
+          <div class="stat"><div class="k">电流 (A)</div><div class="v">{{ fmt(state.batteryStatus.current) }}</div></div>
+          <div class="stat"><div class="k">温度 (°C)</div><div class="v">{{ fmt(state.batteryStatus.temperature) }}</div></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>实时报警</h2>
+        <ul class="list">
+          <li v-if="alarms.length===0" class="muted">(暂无报警)</li>
+          <li v-for="(a,i) in alarms" :key="i">[{{ time(a.timestamp) }}] {{ a.message }}</li>
+        </ul>
+      </div>
+    </aside>
+
+    <main style="display:flex;flex-direction:column;gap:var(--gap);min-height:0">
+      <div class="card">
+        <h2>摄像头主画面</h2>
+        <div class="tabs" style="margin-bottom:8px">
+          <button v-for="cam in state.cameras" :key="cam.id"
+                  :class="['tab', currentCamId===cam.id?'active':'']"
+                  @click="currentCamId=cam.id">#{{cam.id}} {{cam.name}}</button>
+        </div>
+        <div v-if="currentCam" style="display:flex;min-height:0">
+          <div class="video-stage">
+            <video-player :title="currentCam.name" :sourceType="currentCam.sourceType" :url="resolved(currentCam.url)"></video-player>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+  `,
+  setup(props){
+    const route = useRoute();
+    const currentCamId = ref(1);
+    const currentCam = computed(()=> props.state.cameras.find(c=>c.id===currentCamId.value));
+    const alarms = ref([]);
+
+    const pending = reactive({ Start:false, Stop:false, Forward:false, Reverse:false, Refresh:false, Ping:false });
+    const fmt=v=>(v===null||v===undefined||Number.isNaN(v))?'--':v;
+    const time=t=> new Date(t).toLocaleString();
+    const disable = computed(()=> !props.state.plcConnected );
+
+    function resolved(u){ if(!u) return u; let x=u.replace(/\\/g,'/'); if(!x.startsWith('/')) x='/'+x; return x; }
+
+    async function sendCmd(cmd){
+      if(!props.state.plcConnected){ showFeedback('PLC 未连接，无法发送命令', false); return; }
+      try{ pending[cmd]=true; await props.hub.invoke('SendVehicleCommand',1,cmd); }
+      catch(e){ pending[cmd]=false; showFeedback('命令发送失败：'+e.message,false); }
+    }
+    async function refreshNow(){
+      if(!props.state.plcConnected){ showFeedback('PLC 未连接，无法刷新', false); return; }
+      try{ pending.Refresh=true; await props.hub.invoke('RequestSnapshot',1); }
+      catch(e){ pending.Refresh=false; showFeedback('刷新失败：'+e.message,false); }
+    }
+    async function testPlc(){
+      try{
+        pending.Ping=true;
+        await pingPlc();
+        pending.Ping=false;
+        showFeedback(props.state.plcConnected ? (state.plcMessage || 'PLC 连接正常') : (state.plcMessage || 'PLC 未连接'), props.state.plcConnected);
+      }catch(e){
+        pending.Ping=false;
+        showFeedback('PLC 连接异常：'+e.message,false);
+      }
+    }
+    onMounted(()=>{
+      props.hub.on('CommandResult',(res)=>{
+        showFeedback(res.message || (res.success?'操作成功':'操作失败'), !!res.success);
+        if(res.command && pending.hasOwnProperty(res.command)) pending[res.command]=false;
+        if(res.command==='RequestSnapshot') pending.Refresh=false;
+      });
+      props.hub.on('ReceiveAlarm',(a)=>{ alarms.value.unshift(a); if(alarms.value.length>200) alarms.value.pop(); });
+    });
+
+    routerCurrentBridgeId.value = route.params.id;
+    watch(()=>route.params.id, (nv)=>{ routerCurrentBridgeId.value = nv; });
+
+    return { state:props.state, currentCamId, currentCam, fmt, time, alarms, pending, sendCmd, refreshNow, testPlc, resolved, disable };
+  },
+  components:{ VideoPlayer }
+};
+
+/* 监看页面（不变） */
+const MonitorView = {
+  components:{ VideoPlayer },
+  props:['state'],
+  template:`<div class="grid-auto"><div class="card" v-for="cam in state.cameras" :key="cam.id"><h2>#{{cam.id}} - {{cam.name}}</h2><div class="video-stage"><video-player :title="cam.name" :sourceType="cam.sourceType" :url="resolved(cam.url)"></video-player></div></div></div>`,
+  setup(){ function resolved(u){ if(!u) return u; let x=u.replace(/\\/g,'/'); if(!x.startsWith('/')) x='/'+x; return x; } return { resolved }; }
+};
+
+/* 设置页面 —— 仅此处做了修复 */
+const SettingsView = {
+  props:['state'],
+  template:`
+  <div class="card">
+    <h2>摄像头配置（1车 · 4路）</h2>
+    <div class="grid-auto">
+      <div v-for="cam in localCameras" :key="cam.id" class="card" style="background:var(--panel2)">
+        <div class="row" style="justify-content:space-between;align-items:center">
+          <div class="muted">#{{cam.id}}</div>
+          <input v-model="cam.name" placeholder="名称"
+                 style="flex:1;min-width:160px;padding:9px 10px;border-radius:10px;border:1px solid var(--line);background:#15171c;color:var(--text)" />
+        </div>
+        <div class="row">
+          <select v-model="cam.sourceType"
+                  style="flex:1;padding:10px;border-radius:10px;border:1px solid var(--line);background:#15171c;color:var(--text)">
+            <option value="hls">HLS</option>
+            <option value="file">File</option>
+            <option value="usb">USB</option>
+            <option value="webrtc">WebRTC</option>
+          </select>
+          <input v-model="cam.url" placeholder="/streams/veh1_cam1.m3u8 或 /video/demo.mp4"
+                 style="flex:2;padding:10px;border-radius:10px;border:1px solid var(--line);background:#15171c;color:var(--text)" />
+        </div>
+      </div>
+    </div>
+    <div class="row" style="margin-top:8px">
+      <button class="btn" @click="save">保存</button>
+      <button class="btn ghost" @click="reload">重新加载</button>
+    </div>
+  </div>
+  `,
+  setup(props){
+    const localCameras = ref([]);
+
+    // ✅ 统一规范化：兼容 {cameras:[...]} 或 直接数组，且确保 1~4 路齐全
+    function normalizeList(input){
+      let arr = Array.isArray(input) ? input : (Array.isArray(input?.cameras) ? input.cameras : []);
+      // 深拷贝并打默认值
+      arr = arr.map((x, i) => ({
+        id: Number(x?.id ?? (i+1)),
+        name: x?.name ?? `摄像头${i+1}`,
+        sourceType: x?.sourceType ?? 'hls',
+        url: (x?.url ?? `/streams/veh1_cam${i+1}.m3u8`)
+      }));
+      // 保证至少4路
+      for(let i=arr.length; i<4; i++){
+        arr.push({
+          id: i+1,
+          name: `摄像头${i+1}`,
+          sourceType: 'hls',
+          url: `/streams/veh1_cam${i+1}.m3u8`
+        });
+      }
+      // 只展示前4路
+      return arr.slice(0,4);
+    }
+
+    function normalize(each){
+      each.url = (each.url||'').replace(/\\/g,'/').trim();
+      if(each.url && !each.url.startsWith('/')) each.url = '/'+each.url;
+      if(each.sourceType==='hls'){
+        const lower=each.url.toLowerCase();
+        if(!lower.endsWith('.m3u8') && !lower.includes('.')) each.url += '.m3u8';
+      }
+    }
+
+    async function load(){
+      try{
+        const r = await fetch('/api/config/cameras', { headers:{ 'Accept':'application/json' }});
+        if(r.ok){
+          const j = await r.json();
+          localCameras.value = normalizeList(j);
+          return;
+        }
+        // 接口不可用时，用当前状态兜底
+        localCameras.value = normalizeList(JSON.parse(JSON.stringify(props.state.cameras)));
+      }catch{
+        localCameras.value = normalizeList(JSON.parse(JSON.stringify(props.state.cameras)));
+      }
+    }
+
+    async function save(){
+      try{
+        localCameras.value.forEach(normalize);
+        const body = { cameras: localCameras.value };
+        const r = await fetch('/api/config/cameras', {
+          method:'POST',
+          headers:{'Content-Type':'application/json','Accept':'application/json'},
+          body: JSON.stringify(body)
+        });
+        // 不论后端是否写盘成功，先把内存状态更新，避免 UI 不同步
+        props.state.cameras = JSON.parse(JSON.stringify(localCameras.value));
+        if(!r.ok) throw new Error('保存失败');
+        showFeedback('已保存摄像头配置',true);
+      }catch(e){
+        // 允许本地应用（兼容无后端持久化的场景）
+        props.state.cameras = JSON.parse(JSON.stringify(localCameras.value));
+        showFeedback('本地已应用配置（后端保存接口不可用）',true);
+      }
+    }
+
+    async function reload(){
+      await load();
+      // 同步到全局，以便其它页面立即使用
+      props.state.cameras = JSON.parse(JSON.stringify(localCameras.value));
+      showFeedback('已重新加载摄像头配置',true);
+    }
+
+    onMounted(reload);
+    return { localCameras, save, reload };
+  }
+};
+
+const LogsView = { template:`<div class="card"><h2>日志管理</h2><div class="muted">（此处可扩展检索/导出/筛选）</div></div>` };
+
+/* 路由 */
+const routes=[
+  { path:'/', redirect:'/bridges' },
+  { path:'/bridges', component:BridgesHome },
+  { path:'/bridge/:id/control',  component:ControlView,  props:true },
+  { path:'/bridge/:id/monitor',  component:MonitorView,  props:true },
+  { path:'/bridge/:id/settings', component:SettingsView, props:true },
+  { path:'/bridge/:id/logs',     component:LogsView,     props:true },
+];
+const router = createRouter({ history:createWebHistory(), routes });
+
+/* 应用启动 */
+createApp({
+  setup(){
+    function bindHub(){
+      hub.onclose(()=>state.connected=false);
+      hub.onreconnecting(()=>state.connected=false);
+      hub.onreconnected(()=>state.connected=true);
+      hub.on('ReceiveVehicleStatus',(s)=>{ state.vehicleStatus=s||{}; });
+      hub.on('ReceiveBatteryStatus',(s)=>{ state.batteryStatus=s||{}; });
+      hub.on('CommandResult',(res)=>{ showFeedback(res.message || (res.success?'操作成功':'操作失败'), !!res.success); });
+
+      // ✅ 服务端推送 PLC 链路状态
+      hub.on('PlcLink', (x)=>{
+        state.plcConnected = !!(x && x.connected);
+        if (x && x.message) state.plcMessage = x.message;
+      });
+    }
+    function selectBridge(id){ router.push(`/bridge/${id}/control`); }
+
+    onMounted(async ()=>{
+      bindHub();
+      try{ await hub.start(); state.connected=true; }catch(e){ state.connected=false; showFeedback('SignalR 连接失败：'+e.message,false); }
+
+      await loadBridges();
+
+      // 首次与定时 PING PLC
+      await pingPlc();
+      plcTimer = setInterval(pingPlc, 3000);
+
+      const setFromRoute=()=>{ const m=router.currentRoute.value; routerCurrentBridgeId.value = m.params.id? m.params.id : null; };
+      setFromRoute(); router.afterEach(()=>setFromRoute());
+    });
+
+    window.addEventListener('beforeunload', ()=>{ if(plcTimer) clearInterval(plcTimer); });
+
+    return { state, hub, bridges, feedback, currentBridge, selectBridge, plcTitle };
+  }
+}).use(router).mount('#app');
+    </script>
+</body>
+</html>
+
